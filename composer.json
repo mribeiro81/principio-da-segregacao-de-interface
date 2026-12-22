@@ -1,0 +1,16 @@
+{
+    "name": "manoel/app_crm",
+    "description": "APP CRM",
+    "authors": [
+        {
+            "name": "Manoel Ribeiro",
+            "email": "mribeiro81@hotmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "src\\":"src/"
+        }
+    }
+}
